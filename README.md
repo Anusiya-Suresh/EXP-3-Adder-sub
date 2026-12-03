@@ -18,9 +18,10 @@ half_add_sub.v	Arithmetic-circuit RTL
 half_add_sub_tb.v	Stimulus and VCD generation
 
 ### Verilog Program
-```
-```
+<img width="1907" height="972" alt="Screenshot 2026-12-03 155827" src="https://github.com/user-attachments/assets/57e16a43-e0cc-45d5-9773-e78ab3d423c6" />
+
 ### Testbench Program
+<img width="1866" height="972" alt="Screenshot 2026-12-03 155809" src="https://github.com/user-attachments/assets/d86cbc33-f4fa-4433-a065-58ab198bb77d" />
 
 
 ### Truth Table
@@ -85,6 +86,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Output
 
+<img width="1910" height="1012" alt="Screenshot 2026-12-03 160411" src="https://github.com/user-attachments/assets/1af68e58-668e-4ee9-b361-f3d5bd428f25" />
 
 ### Viva-Voce Questions
 
